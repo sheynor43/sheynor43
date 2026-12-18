@@ -46,7 +46,7 @@
 <!-- RECENT:START -->
 | Project | Description | Language | Updated |
 | --- | --- | --- | --- |
-| [**sector43-clans**](https://github.com/sheynor43/sector43-clans) | Lightweight server-side clan mod for NeoForge 26.1.2: tag &amp; color next to names, LuckPerms permissions | Java | 2026-12-10 |
+| [**sector43-clans**](https://github.com/sheynor43/sector43-clans) | Lightweight server-side clan mod for NeoForge 26.1.2: tag &amp; color next to names, LuckPerms permissions | Java | 2026-12-17 |
 | [**SleepVote-1.21.11**](https://github.com/sheynor43/SleepVote-1.21.11) | A lightweight Paper plugin that lets players vote to skip the night by sleeping in a bed. | Java | 2026-12-10 |
 | [**Netheroverheat-1.21.11**](https://github.com/sheynor43/Netheroverheat-1.21.11) | Nether overheat mechanic for Paper 1.21.11 — reuses the air-bubble bar as a coolant gauge | Java | 2026-12-04 |
 | [**Worldtoggle-1.21.11**](https://github.com/sheynor43/Worldtoggle-1.21.11) | Плагин для блокировки Незера и Энда по команде /worldtoggle &lt;world&gt; &lt;on\|off&gt; | Java | 2026-12-04 |
