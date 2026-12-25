@@ -61,8 +61,8 @@
   <img src="https://img.shields.io/badge/Rust-111111?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
   <img src="https://img.shields.io/badge/C%23-111111?style=flat-square&logo=dotnet&logoColor=white" alt="C#" />
   <img src="https://img.shields.io/badge/Java-111111?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/WGSL-111111?style=flat-square&logo=webgpu&logoColor=white" alt="WGSL" />
   <img src="https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/WGSL-111111?style=flat-square&logo=webgpu&logoColor=white" alt="WGSL" />
   <img src="https://img.shields.io/badge/C%2B%2B-111111?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/Shell-111111?style=flat-square&logo=gnubash&logoColor=white" alt="Shell" />
 </p>
